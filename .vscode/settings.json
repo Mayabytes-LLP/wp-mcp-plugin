@@ -9,7 +9,7 @@
     "**/.git/**",
     "**/vendor/**/vendor/**"
   ],
-  "task.allowAutomaticTasks": "off",
+  "task.allowAutomaticTasks": true,
   "debug.openDebug": "neverOpen",
   "terminal.integrated.inheritEnv": false,
   "tasks": {
